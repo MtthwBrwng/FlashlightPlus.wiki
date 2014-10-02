@@ -24,17 +24,17 @@ When configuring the config you may use color codes to set custom colored on/off
 # Permissions:
   * `flashlight.use:`
 *     `description: Use of the flashlight`
-*   `flashlight.use.on:`
+  *   `flashlight.use.on:`
 *     `description: Turns the flashlight on`
-*   `flashlight.use.off:`
+  *   `flashlight.use.off:`
 *     `description: Turns flashlight off`
-*   `flashlight.use.spawn:`
+  *   `flashlight.use.spawn:`
 *     `description: Spawns in Flashlight torch`
-*   `flashlight.admin.reload:`
+  *   `flashlight.admin.reload:`
 *     `description: Reload the configuration file`
-*   `flashlight.bypasscooldown:`
+  *   `flashlight.bypasscooldown:`
 *     `description: Allow bypass of the cool down`
-*   `flashlight.use.torch:`
+  *   `flashlight.use.torch:`
 *     `description: Allows use of the torch`
-*   `flashlight.admin.sign:`
+  *   `flashlight.admin.sign:`
 *     `description: Ability to create FlashlightPlus sign`
