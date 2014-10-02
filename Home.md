@@ -19,6 +19,6 @@ This plugin gives a user an unlimited potion effect using a Command/Sign/Torch.
 When configuring the config you may use color codes to set custom colored on/off messages. Color code reference guide can be found [here](http://ess.khhq.net/mc/).
 
 # Commands:
-> commands:
+`commands:
   flashlight:
-    description: Base flashlight command
+    description: Base flashlight command`
