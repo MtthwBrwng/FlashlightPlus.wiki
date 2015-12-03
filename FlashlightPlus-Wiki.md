@@ -29,6 +29,7 @@ FlashlightPlus has a few commands that may command in handy
 
 # Flashlight Sign Creation:
 To create a flashlight sign it very simple.
+
 1. Place down a sign
 2. On the first line of the sign write `[Flashlight]
 3. Done, you should now have a flashlight sign
